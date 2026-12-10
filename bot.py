@@ -5,7 +5,7 @@ import logging
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, CallbackQueryHandler, ContextTypes, filters
 
-BOT_TOKEN = "PUT_YOUR_BOT_TOKEN_HERE"
+BOT_TOKEN = "9091016971:AAEfI-uAp5ooJEiOkKD4eZB8b1oIOVQPMq8"
 ADMIN_ID = 8510949694
 SITE_URL = "https://msanzi-prediction-site.vercel.app"
 
